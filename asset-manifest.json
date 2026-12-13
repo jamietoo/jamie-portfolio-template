@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/jamie-portfolio-template/static/css/main.bcd49b7a.css",
-    "main.js": "/jamie-portfolio-template/static/js/main.0605510e.js",
+    "main.css": "/jamie-portfolio-template/static/css/main.64d75ebd.css",
+    "main.js": "/jamie-portfolio-template/static/js/main.9510784c.js",
     "static/js/453.b05d8aa5.chunk.js": "/jamie-portfolio-template/static/js/453.b05d8aa5.chunk.js",
     "static/media/jamie.png": "/jamie-portfolio-template/static/media/jamie.027247cd0563f64f6e0f.png",
     "static/media/screenshot.png": "/jamie-portfolio-template/static/media/screenshot.171f42be7b9f50e3b7f2.png",
@@ -12,14 +12,20 @@
     "static/media/bg-dark.png": "/jamie-portfolio-template/static/media/bg-dark.f420c6b8458af72de935.png",
     "static/media/dental-health-forms.png": "/jamie-portfolio-template/static/media/dental-health-forms.4cbb7ba34f6edbb3547c.png",
     "static/media/Zalora.png": "/jamie-portfolio-template/static/media/Zalora.f4de35b285805653c242.png",
+    "static/media/exam-portal-import.jpg": "/jamie-portfolio-template/static/media/exam-portal-import.95b21ba26efb7de18dbb.jpg",
+    "static/media/exam-portal-examiner-copy.jpg": "/jamie-portfolio-template/static/media/exam-portal-examiner-copy.e0d77820a2aba9bec155.jpg",
+    "static/media/exam-portal-generate.jpg": "/jamie-portfolio-template/static/media/exam-portal-generate.6dda9798c8cb570d262d.jpg",
+    "static/media/exam-portal-papers.jpg": "/jamie-portfolio-template/static/media/exam-portal-papers.b408ece3973014f71b62.jpg",
+    "static/media/exam-portal-cover.jpg": "/jamie-portfolio-template/static/media/exam-portal-cover.00b0f4dc1dd0ef830b84.jpg",
+    "static/media/exam-portal-picker.jpg": "/jamie-portfolio-template/static/media/exam-portal-picker.709dfa2342fae6698988.jpg",
     "static/media/govtech-bob-cover.png": "/jamie-portfolio-template/static/media/govtech-bob-cover.79da69b0c1074f4f7ff8.png",
     "index.html": "/jamie-portfolio-template/index.html",
-    "main.bcd49b7a.css.map": "/jamie-portfolio-template/static/css/main.bcd49b7a.css.map",
-    "main.0605510e.js.map": "/jamie-portfolio-template/static/js/main.0605510e.js.map",
+    "main.64d75ebd.css.map": "/jamie-portfolio-template/static/css/main.64d75ebd.css.map",
+    "main.9510784c.js.map": "/jamie-portfolio-template/static/js/main.9510784c.js.map",
     "453.b05d8aa5.chunk.js.map": "/jamie-portfolio-template/static/js/453.b05d8aa5.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.bcd49b7a.css",
-    "static/js/main.0605510e.js"
+    "static/css/main.64d75ebd.css",
+    "static/js/main.9510784c.js"
   ]
 }
