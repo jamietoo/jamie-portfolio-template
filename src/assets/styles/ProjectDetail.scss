@@ -273,3 +273,30 @@
     }
   }
 }
+
+.screens {
+  .screens-note {
+    font-size: 0.95rem;
+    color: #777;
+    font-style: italic;
+  }
+
+  figure {
+    margin: 0 0 32px;
+
+    img {
+      width: 100%;
+      display: block;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    figcaption {
+      margin-top: 10px;
+      color: #555;
+      font-size: 0.98rem;
+      line-height: 1.6;
+    }
+  }
+}

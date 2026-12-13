@@ -7,3 +7,4 @@ export { default as Project } from "./Project";
 export { default as Contact } from "./Contact";
 export { default as GovTechBob } from "./GovTechBob";
 export { default as Unscripted } from "./Unscripted";
+export { default as ExamPortal } from "./ExamPortal";

@@ -8,6 +8,7 @@ import {
   Navigation,
   Footer,
   Unscripted,
+  ExamPortal,
 } from "./components";
 import FadeIn from './components/FadeIn';
 import OngoingProject from './components/comingsoon';
@@ -49,6 +50,7 @@ function App() {
           } />
           <Route path="/projects/govtech-bob" element={<GovTechBob />} />
           <Route path="/projects/unscripted" element={<Unscripted />} />
+          <Route path="/projects/exam-portal" element={<ExamPortal />} />
           <Route path="/projects/unsupervised" element={<OngoingProject />} />
         </Routes>
       </div>

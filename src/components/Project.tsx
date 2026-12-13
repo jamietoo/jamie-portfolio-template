@@ -8,12 +8,18 @@ import DentalHealth from '../assets/images/dental-health-forms.png';
 import NotionKanban from '../assets/images/notion-kanban.png';
 import UnscriptedCover from '../assets/images/screenshot.png';
 import GovTechCover from '../assets/images/govtech-bob-cover.png';
+import ExamPortalCover from '../assets/images/exam-portal-cover.jpg';
 
 function Project() {
     return(
     <div className="projects-container" id="projects">
         <h1>Personal Projects</h1>
         <div className="projects-grid">
+          <div className="project">
+            <Link to="/projects/exam-portal"><img src={ExamPortalCover} className="zoom project-cover" alt="Exam Portal"/></Link>
+            <Link to="/projects/exam-portal"><h2>Exam Portal | Internal Tool for Building Exam Papers</h2></Link>
+            <p>Owned and built an internal web app for inlingua teachers that builds Reading exam papers from a question bank and produces the Candidate's and Examiner's Copies as PDF and Word. It records which Student IDs sat each paper so new papers avoid repeated questions, and lets teachers add past papers from their Word files. Wrote the brief and PRD, built it with AI coding tools, and shipped three releases with staging tests, backups and a handover guide.</p>
+          </div>
           <div className="project">
             <Link to="/projects/unscripted"><img src={UnscriptedCover} className="zoom project-cover" alt="Unscripted cover"/></Link>
             <Link to="/projects/unscripted"><h2>Unscripted | Product Design & Implementation</h2></Link>
